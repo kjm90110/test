@@ -1,0 +1,4 @@
+# 버전 관리에서 제외할 파일들을 gitignore에 작성합니다
+# *.txt
+# images/
+memo.txt
